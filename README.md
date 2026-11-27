@@ -1,4 +1,12 @@
 <h1 align="center">Hi, I'm Mohammed Al-Mansi 👋</h1>
+<h1 align="center">Hi, I'm Mohammed Al-Mansi 👋</h1>
+
+<!-- أضف هنا -->
+<div align="center">
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Mobile+Developer+%7C+Flutter+%26+Swift;n8n+Automation+%7C+REST+APIs;Always+building+something+🚀)](https://git.io/typing-svg)
+</div>
+
+---
 
 <p align="center">
   <b>Mobile Developer | Flutter • Swift | Automation & API Integration</b>
